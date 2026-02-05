@@ -1,0 +1,7 @@
+# Environment
+.env
+node_modules
+
+# Build and local data
+.next
+.data
